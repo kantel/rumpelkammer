@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: 34mcu-qg8re
+created: 2026-11-30T22:40:46+01:00
