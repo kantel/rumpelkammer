@@ -1,2 +1,3 @@
-# rumpelkammer
-Jörgs digitale Rumpelkammer
+# Jörgs digitale Rumpelkammer
+
+Andere haben einen digitalen Garten, ich habe eine digitale Rumpelkammer.
