@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1798637994_4d488e30",
+    "rel_path": "firststeps.md",
+    "sha256": "4d488e30da935ff97ed1b011b764877d49c94fbdede695431e6a27be53d530d9",
+    "size": 493,
+    "created_at": 1798637994,
+    "label": "Auto-save snapshot",
+    "device": "SoloMD"
+  },
+  {
+    "id": "1798633746_8732243f",
+    "rel_path": "firststeps.md",
+    "sha256": "8732243f484130d00e0584279178c619fc5ebdf69280b369a9e0ac5791896102",
+    "size": 493,
+    "created_at": 1798633746,
+    "label": "Auto-save snapshot",
+    "device": "SoloMD"
+  },
+  {
+    "id": "1798633695_171f3d6b",
+    "rel_path": "firststeps.md",
+    "sha256": "171f3d6bfefd1fc77d048f7a4d19e6a2b5d9413327f2edf2bd22c9581a2ab07b",
+    "size": 521,
+    "created_at": 1798633695,
+    "label": "Auto-save snapshot",
+    "device": "SoloMD"
+  }
+]

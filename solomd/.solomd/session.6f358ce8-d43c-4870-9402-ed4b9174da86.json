@@ -1,0 +1,22 @@
+{
+  "device_id": "6f358ce8-d43c-4870-9402-ed4b9174da86",
+  "device_label": "MacIntel",
+  "saved_at": 1781804591,
+  "active_index": 0,
+  "tabs": [
+    {
+      "file_path": "/Users/kantel/Nextcloud/Notizen/tests/solomd/firststeps.md",
+      "file_name": "firststeps.md",
+      "cursor_line": null,
+      "cursor_col": null,
+      "rel_path": "firststeps.md"
+    },
+    {
+      "file_path": "/Users/kantel/Nextcloud/Notizen/tests/solomd/secondpage.md",
+      "file_name": "secondpage.md",
+      "cursor_line": null,
+      "cursor_col": null,
+      "rel_path": "secondpage.md"
+    }
+  ]
+}
